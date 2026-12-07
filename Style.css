@@ -1,0 +1,488 @@
+/* Reset & Spotify Base Font */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Dark Gradient Background & Vertical Stack */
+body {
+  background: linear-gradient(180deg, #1f1f1f 0%, #121212 100%);
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Spotibai Brand Header */
+#Spotibai_title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #1ed760; /* Spotify Green */
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* Centered Login Card */
+.form {
+  background-color: #121212;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+/* Clean Up <br> Spacing & Use Grid Layout */
+form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+form br {
+  display: none;
+}
+
+/* Labels */
+.username,
+.password {
+  grid-column: 1 / -1;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.password {
+  margin-top: 18px;
+}
+
+/* Text & Password Inputs */
+#name,
+#pass {
+  width: 100%;
+  padding: 14px;
+  background-color: #121212;
+  border: 1px solid #727272;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#name {
+  grid-column: 1 / -1;
+  border-radius: 6px;
+}
+
+/* Join Password Input & "Show" Button Seamlessly */
+#pass {
+  grid-column: 1 / 2;
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+}
+
+#button {
+  grid-column: 2 / 3;
+  height: 100%;
+  padding: 0 16px;
+  background-color: #121212;
+  border: 1px solid #727272;
+  border-left: none;
+  border-radius: 0 6px 6px 0;
+  color: #b3b3b3;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#button:hover {
+  color: #ffffff;
+}
+
+/* Input Hover & Focus States */
+#name:hover,
+#pass:hover,
+#pass:hover + #button {
+  border-color: #ffffff;
+}
+
+#name:focus,
+#pass:focus,
+#pass:focus + #button {
+  border-color: #ffffff;
+  box-shadow: inset 0 0 0 1px #ffffff;
+}
+
+/* Spotify Green Pill Submit Button */
+#Submit_btn {
+  grid-column: 1 / -1;
+  margin-top: 28px;
+  padding: 14px;
+  background-color: #1ed760;
+  color: #000000;
+  border: none;
+  border-radius: 500px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+#Submit_btn:hover {
+  background-color: #1fdf64;
+  transform: scale(1.03);
+}
+
+#Submit_btn:active {
+  background-color: #169c46;
+  transform: scale(0.99);
+}
+
+#register_btn {
+  margin-top: 30px;
+  margin-left: 50px;
+  text-align: center;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+#register_btn:hover {
+  color: #1ed760;
+  text-decoration: none;
+}
+
+/* ================= MAIN PAGE ================= */
+body.main_page {
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  padding: 32px 16px 60px;
+}
+
+/* Each section is a card */
+body.main_page > div {
+  width: 100%;
+  max-width: 720px;
+  background-color: #181818;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Header card (welcome + username + logout) */
+body.main_page > div.title_class {
+  background: linear-gradient(135deg, #1ed76033, #181818 70%);
+  position: relative;
+  text-align: left;
+}
+
+#welcome_spotibai_id {
+  color: #1ed760;
+  font-size: 2rem;
+  text-transform: capitalize;
+  margin-bottom: 6px;
+}
+
+#username_id {
+  font-size: 1rem;
+  color: #b3b3b3;
+  font-weight: 500;
+}
+
+#logout_btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  padding: 8px 18px;
+  border: 1px solid #727272;
+  border-radius: 500px;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.1s ease;
+}
+
+#logout_btn:hover {
+  border-color: #ffffff;
+  transform: scale(1.04);
+}
+
+/* Section headings */
+body.main_page h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+
+/* Forms: override the login page's grid layout */
+body.main_page form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Text inputs and dropdowns */
+body.main_page input[type="text"],
+body.main_page select {
+  flex: 1;
+  min-width: 160px;
+  padding: 12px 14px;
+  background-color: #121212;
+  border: 1px solid #727272;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+body.main_page input[type="text"]:hover,
+body.main_page input[type="text"]:focus,
+body.main_page select:hover,
+body.main_page select:focus {
+  border-color: #ffffff;
+}
+
+/* File picker */
+body.main_page input[type="file"] {
+  flex: 1;
+  min-width: 200px;
+  color: #b3b3b3;
+  font-size: 0.85rem;
+}
+
+body.main_page input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 8px 14px;
+  background-color: #2a2a2a;
+  border: none;
+  border-radius: 500px;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+body.main_page input[type="file"]::file-selector-button:hover {
+  background-color: #3a3a3a;
+}
+
+/* Green pill buttons */
+body.main_page button {
+  padding: 10px 20px;
+  background-color: #1ed760;
+  color: #000000;
+  border: none;
+  border-radius: 500px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+body.main_page button:hover {
+  background-color: #1fdf64;
+  transform: scale(1.04);
+}
+
+body.main_page button:active {
+  background-color: #169c46;
+  transform: scale(0.98);
+}
+
+/* Small hide/show button next to "Your Playlists" */
+#toggle_playlists {
+  margin-left: 10px;
+  padding: 4px 14px;
+  background-color: transparent;
+  color: #b3b3b3;
+  border: 1px solid #727272;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  vertical-align: middle;
+}
+
+#toggle_playlists:hover {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* Remove buttons (only exist inside the playlist list) */
+#playlist_list form button {
+  background-color: #2a2a2a;
+  color: #ff6b6b;
+}
+
+#playlist_list form button:hover {
+  background-color: #3a1f1f;
+}
+
+/* Song cards inside "Your Songs" */
+body.main_page > div > div:not(#playlist_list) {
+  background-color: #222222;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+body.main_page > div > div:not(#playlist_list) > p {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+body.main_page small {
+  color: #b3b3b3;
+  font-weight: 400;
+}
+
+/* Audio players */
+body.main_page audio {
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 500px;
+}
+
+/* Playlist links */
+#playlist_list > p a {
+  display: block;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  background-color: #222222;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#playlist_list > p a:hover {
+  background-color: #2f2f2f;
+  color: #1ed760;
+}
+
+/* Songs shown under the opened playlist */
+#playlist_list > div {
+  margin: 0 0 14px 14px;
+  padding-left: 14px;
+  border-left: 3px solid #1ed760;
+}
+
+#playlist_list > div > p {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* Empty-state messages */
+body.main_page p {
+  color: #d0d0d0;
+}
+
+/* ================= REGISTER PAGE ================= */
+body.register_page h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+body.register_page form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+body.register_page label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+body.register_page input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  background-color: #121212;
+  border: 1px solid #727272;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.register_page input:hover {
+  border-color: #ffffff;
+}
+
+body.register_page input:focus {
+  border-color: #ffffff;
+  box-shadow: inset 0 0 0 1px #ffffff;
+}
+
+/* Spotify Green Pill Register Button */
+body.register_page button[type="submit"] {
+  margin-top: 10px;
+  padding: 14px;
+  background-color: #1ed760;
+  color: #000000;
+  border: none;
+  border-radius: 500px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+body.register_page button[type="submit"]:hover {
+  background-color: #1fdf64;
+  transform: scale(1.03);
+}
+
+body.register_page button[type="submit"]:active {
+  background-color: #169c46;
+  transform: scale(0.99);
+}
+
+/* Back to Login Link */
+#back_login_btn {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #292929;
+  text-align: center;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+#back_login_btn:hover {
+  color: #1ed760;
+  text-decoration: none;
+}
+
+/* Used by the hide/show button */
+.hidden {
+  display: none;
+}
